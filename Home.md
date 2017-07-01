@@ -7,3 +7,4 @@
 * ng serve
 * http://localhost:4200/
 * TypeScript is compiled to JavaScript
+* npm install --save bootstrap
